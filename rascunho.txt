@@ -1,0 +1,6 @@
+ try {
+let cliente = null;
+console.log(cliente.nome);
+} catch (error) {
+    alert("Ocorreu um erro: " + error.message);
+}
